@@ -35,7 +35,7 @@ As a disclaimer, before readers dive into the topic, this research was conducted
 </p>
 
 
-## Technology 
+## Tools
 <p align="center">
   <img width="50px" src="https://imgur.com/l1a3XsY.png"/></a>&#8287;&#8287;&#8287;&#8287;&#8287;
   <img width="50px" src="https://imgur.com/OwWy9VI.png"/></a>&#8287;&#8287;&#8287;&#8287;&#8287;
@@ -44,4 +44,5 @@ As a disclaimer, before readers dive into the topic, this research was conducted
   <img width="50px" src="https://matplotlib.org/stable/_images/sphx_glr_logos2_001_2_00x.png"/></a>&#8287;&#8287;&#8287;&#8287;&#8287;
   
 </p>
+
 
